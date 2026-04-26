@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: white;
+      overflow-x: hidden;
+      background: #0f2027;
+    }
+
+    /* Animated tech background */
+    body::before {
+      content: "";
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      background: url('https://2021-2025.state.gov/wp-content/uploads/2019/04/Science-Technology-shutterstock_449187505.jpg') no-repeat center/cover;
+      opacity: 0.15;
+      z-index: -2;
+    }
+
+    body::after {
+      content: "";
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      z-index: -1;
+    }
+
+    header {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      flex-direction: column;
+    }
+
+    .profile-img {
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #00c6ff;
+      margin-bottom: 20px;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    h1 {
+      font-size: 3rem;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    p {
+      margin-top: 10px;
+      opacity: 0.8;
+    }
+
+    .btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      background: #00c6ff;
+      color: black;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #0072ff;
+      color: white;
+      transform: scale(1.1);
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      padding: 20px;
+      border-radius: 15px;
+      margin-bottom: 20px;
+      backdrop-filter: blur(10px);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      opacity: 0.6;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px);} 
+      to { opacity: 1; transform: translateY(0);} 
+    }
+
+    @keyframes float {
+      0%,100% { transform: translateY(0);} 
+      50% { transform: translateY(-10px);} 
+    }
+
+    .hidden {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 1s;
+    }
+
+    .show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <!-- Replace this image with your own -->
+  <img src="formal attire-with name.png" alt="Profile" class="profile-img">
+  
+  <h1>Hello, I'm Hans Christian B. Madriaga</h1>
+  <p>A passionate IT Graduate & Future Professional</p>
+  <button class="btn" onclick="scrollToSection()">Explore</button>
+</header>
+
+<section id="about" class="hidden">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>I am an IT graduate with a strong interest in technology, web development, innovation, computer hardware & software, networking, cloud-based, and cybersecurity. I enjoy creating modern, user-friendly applications and continuously learning new skills to improve my craft.</p>
+  </div>
+</section>
+
+<section id="skills" class="hidden">
+  <h2>Skills</h2>
+  <div class="card">
+    <p>• HTML</p>
+    <p>• CSS</p>
+    <p>• JavaScript</p>
+    <p>• Basic PHP</p>
+    <p>• Basic MYSQL</p>
+    <p>• Basic Python</p>
+    <p>• Basic C++</p>
+    <p>• Frontend Design</p>
+    <p>• DevOps</p>
+    <p>• ERP</p>
+    <p>• Basic Web Development</p>
+    <p>• Troubleshooting</p>
+    <p>• Communication</p>
+    <p>• Driving</p>
+    <p>• Problem Solving</p>
+  </div>
+</section>
+
+<section id="projects" class="hidden">
+  <h2>Projects</h2>
+  <div class="card">
+    <p>• Portfolio Website</p>
+    <p>• Animated Landing Page</p>
+    <p>• E-commerce Website</p>
+    <p>• Hosting</p>
+  </div>
+</section>
+
+<section id="contact" class="hidden">
+  <h2>Contact</h2>
+  <div class="card">
+    <p>Email: hansmadriaga5@gmail.com</p>
+    <p>Phone: 09686653334</p>
+  </div>
+</section>
+
+<section id="Work Experience" class="hidden">
+  <h2>Work Experience</h2>
+  <div class="card">
+    <p>One Roadway Trucking Services Inc.</p>
+    <p>• 486 Hours On-the-Job Training</p>
+    <p>• HR Assistant</p>
+    <p>• Motor Pool Admin Assistant</p>
+    <p>• Encoder</p>
+    <p>• Inventory Management System</p>
+  </div>
+</section>
+
+<section id="Certificates" class="hidden">
+  <h2>Certificates</h2>
+  <div class="card">
+    <img src="coc.jpg" alt="Certificate of Completion" width="550" height="500">
+    <img src="7f440818-cea6-45e5-b6cc-4a6663157d84.jpg" alt="Certificate of Completion" width="550" height="500">
+    <img src="viber_image_2026-04-18_17-56-16-908.jpg" alt="Certificate of Completion" width="550" height="500">
+    <img src="viber_image_2026-04-18_17-56-17-303.jpg" alt="Certificate of Completion" width="550" height="500">
+    <img src="viber_image_2026-04-18_17-56-17-672.jpg" alt="Certificate of Completion" width="550" height="500">
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026</p>
+</footer>
+
+<script>
+  function scrollToSection() {
+    document.getElementById('about').scrollIntoView({ behavior: 'smooth' });
+  }
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  });
+
+  document.querySelectorAll('.hidden').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
